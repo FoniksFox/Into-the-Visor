@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  background-color: #f8fafc;
+  color: #1e293b;
+  --color-sci-fi-900: #ffffff;
+  --color-sci-fi-800: #f1f5f9;
+  --color-sci-fi-700: #e2e8f0;
+  --color-sci-fi-500: #94a3b8;
+  --color-sci-fi-300: #64748b;
+  --color-sci-fi-100: #0f172a;
+  --color-sci-fi-accent: #0ea5e9;
+  --color-sci-fi-warning: #eab308;
+  --color-sci-fi-danger: #ef4444;
+  --color-sci-fi-success: #22c55e;
+}
+
+@theme {
+  --color-sci-fi-900: var(--color-sci-fi-900);
+  --color-sci-fi-800: var(--color-sci-fi-800);
+  --color-sci-fi-700: var(--color-sci-fi-700);
+  --color-sci-fi-500: var(--color-sci-fi-500);
+  --color-sci-fi-300: var(--color-sci-fi-300);
+  --color-sci-fi-100: var(--color-sci-fi-100);
+  --color-sci-fi-accent: var(--color-sci-fi-accent);
+  --color-sci-fi-warning: var(--color-sci-fi-warning);
+  --color-sci-fi-danger: var(--color-sci-fi-danger);
+  --color-sci-fi-success: var(--color-sci-fi-success);
+}
+
+body {
+  margin: 0;
+  overflow: hidden; /* Prevent scrollbars for the 3D view */
+}
